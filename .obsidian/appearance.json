@@ -1,0 +1,9 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "Tokyo Night",
+  "showRibbon": true,
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "center-mermaid"
+  ]
+}

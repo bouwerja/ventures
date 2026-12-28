@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"14309e58c629a769","x":-620,"y":-100,"width":125,"height":60,"type":"text","text":"Hompage"},
+		{"id":"8ebda45d38c7afd3","x":-420,"y":-100,"width":191,"height":60,"type":"text","text":"Login / Signup"},
+		{"id":"c608af8ad8d69d44","x":-160,"y":-100,"width":272,"height":60,"type":"text","text":"Available Competitions"},
+		{"id":"32dcc344ceee03c4","x":-389,"y":100,"width":203,"height":60,"type":"text","text":"Different Games Available"},
+		{"id":"0818fcbc499a4e84","x":-160,"y":100,"width":174,"height":60,"type":"text","text":"Each Comp has specific goal"},
+		{"id":"80e9531796f2a62e","x":54,"y":100,"width":220,"height":60,"type":"text","text":"Earns XP for work towards goal"},
+		{"id":"fcb0fdffa1409764","x":54,"y":266,"width":220,"height":160,"type":"text","text":"Threshold: 500XP\n\nUser earns 1500XP\n\nUser gets 3 entries"},
+		{"id":"553207ca36c99329","x":-173,"y":266,"width":200,"height":193,"type":"text","text":"1. Play time\n2. Rank advancements\n3. Kills / Deaths\n4. etc."},
+		{"id":"30ac70330f71ed7d","x":386,"y":-115,"width":174,"height":91,"type":"text","text":"Entry into Promotional Competition"},
+		{"id":"2c6a0fb091e84814","x":700,"y":-99,"width":169,"height":60,"type":"text","text":"10 Winners are Selected"},
+		{"id":"9ed339ac1b6d096d","x":660,"y":101,"width":250,"height":60,"type":"text","text":"Selection is Random"},
+		{"id":"65c0f7520fb28fd7","x":1060,"y":-99,"width":250,"height":60,"type":"text","text":"Cash or Prizes Payout"}
+	],
+	"edges":[
+		{"id":"3eb16e87d441e4db","fromNode":"14309e58c629a769","fromSide":"right","toNode":"8ebda45d38c7afd3","toSide":"left"},
+		{"id":"5988780cc17b5caa","fromNode":"8ebda45d38c7afd3","fromSide":"right","toNode":"c608af8ad8d69d44","toSide":"left"},
+		{"id":"fc4eea85ca020617","fromNode":"c608af8ad8d69d44","fromSide":"bottom","toNode":"32dcc344ceee03c4","toSide":"top"},
+		{"id":"7c4e6bbe1d5efc05","fromNode":"c608af8ad8d69d44","fromSide":"bottom","toNode":"0818fcbc499a4e84","toSide":"top"},
+		{"id":"e962081c9875e8db","fromNode":"c608af8ad8d69d44","fromSide":"bottom","toNode":"80e9531796f2a62e","toSide":"top"},
+		{"id":"14b56092e7e3c81a","fromNode":"80e9531796f2a62e","fromSide":"bottom","toNode":"fcb0fdffa1409764","toSide":"top"},
+		{"id":"900503bf7d9a7f88","fromNode":"0818fcbc499a4e84","fromSide":"bottom","toNode":"553207ca36c99329","toSide":"top"},
+		{"id":"e1931f4a4b645e9d","fromNode":"c608af8ad8d69d44","fromSide":"right","toNode":"30ac70330f71ed7d","toSide":"left"},
+		{"id":"ad50e42fd33b4192","fromNode":"80e9531796f2a62e","fromSide":"right","toNode":"30ac70330f71ed7d","toSide":"left"},
+		{"id":"e1bf9c56b7da62a5","fromNode":"30ac70330f71ed7d","fromSide":"right","toNode":"2c6a0fb091e84814","toSide":"left"},
+		{"id":"4651e9ec6cfc2578","fromNode":"2c6a0fb091e84814","fromSide":"bottom","toNode":"9ed339ac1b6d096d","toSide":"top"},
+		{"id":"faef85da4f6d594b","fromNode":"2c6a0fb091e84814","fromSide":"right","toNode":"65c0f7520fb28fd7","toSide":"left"},
+		{"id":"12b37e2bca0404d6","fromNode":"9ed339ac1b6d096d","fromSide":"right","toNode":"65c0f7520fb28fd7","toSide":"left"}
+	]
+}

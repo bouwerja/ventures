@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "fe27b3d505631ab8",
+    "type": "split",
+    "children": [
+      {
+        "id": "1329aee3b3718c71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc54f6e6eabac99a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d757c75bfc58f955",
+    "type": "split",
+    "children": [
+      {
+        "id": "a77cc9ea770d3653",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24d4cb87fd019beb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b06b4d2771f2ac48",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0b8b6f52dfa1f1cc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9e7ab97ec1fbc11e",
+    "type": "split",
+    "children": [
+      {
+        "id": "3aae9902cd76b0d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "543659ebb4aed3e9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2028_defer/BI Service (synapsestack.com)/Learning Resources.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Learning Resources"
+            }
+          },
+          {
+            "id": "e880f803c43c2832",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2028_defer/BI Service (synapsestack.com)/Learning Resources.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Learning Resources"
+            }
+          },
+          {
+            "id": "205d338b916fb38e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "07d7eccea5d91a61",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d6e0bc80bcda564a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2028_defer/BI Service (synapsestack.com)/Learning Resources.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Learning Resources"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "24d4cb87fd019beb",
+  "lastOpenFiles": [
+    "2028_defer",
+    "2028_defer/Go Apache Airflow/Marketing.md",
+    "2028_defer/Go Apache Airflow/Initial Idea.md",
+    "2028_defer/Go Apache Airflow/Finance.md",
+    "2028_defer/Go Apache Airflow/Airflow Summary.md",
+    "2028_defer/Go Apache Airflow",
+    "Contested-Games (contested-games.net)/Old Spec/Progress.md",
+    "Contested-Games (contested-games.net)/Old Spec/IMPORTANT.md",
+    "Contested-Games (contested-games.net)/Old Spec/Contested Games Business Specification.md",
+    "Contested-Games (contested-games.net)/Old Spec/Activity.canvas",
+    "Contested-Games (contested-games.net)/Prompt Output.md",
+    "Contested-Games (contested-games.net)/Old Spec",
+    "Contested-Games (contested-games.net)/New Contested Games Spec.md",
+    "Contested-Games (contested-games.net)",
+    "2028_defer/BI Service (synapsestack.com)/Golang/Packt/Packt Go Essentials.md",
+    "2028_defer/BI Service (synapsestack.com)/Golang/Edureka (shit)/Programming with Golang.md",
+    "2028_defer/BI Service (synapsestack.com)/Golang/Edureka (shit)/Advanced Golang Concepts.md",
+    "2028_defer/BI Service (synapsestack.com)/Linux/Linux.md",
+    "2028_defer/BI Service (synapsestack.com)/Golang/Packt",
+    "2028_defer/BI Service (synapsestack.com)/Golang/Edureka (shit)",
+    "2028_defer/BI Service (synapsestack.com)/AWS/Intro to IT and AWS Cloud.md",
+    "2028_defer/BI Service (synapsestack.com)/AWS/AWS Cloud Technical Essentials.md",
+    "2028_defer/BI Service (synapsestack.com)/synapsestack.com.md",
+    "2028_defer/BI Service (synapsestack.com)/Scope.md",
+    "2028_defer/BI Service (synapsestack.com)/Linux",
+    "2028_defer/BI Service (synapsestack.com)/Learning Resources.md",
+    "2028_defer/BI Service (synapsestack.com)/Learn & Work Balance.md",
+    "2028_defer/BI Service (synapsestack.com)/Golang",
+    "2028_defer/BI Service (synapsestack.com)/AWS",
+    "2028_defer/BI Service (synapsestack.com)",
+    "2027/07-Microcontroller-Projects/README.md",
+    "2027/06-Crypto-Trading-Bot/README.md",
+    "2027/05-AIL/README.md",
+    "2027/04-Contested-Games/README.md",
+    "2027/03-ZaPoll/README.md",
+    "2027/02-Raspberry-Pi-NAS/README.md",
+    "2027/07-Microcontroller-Projects",
+    "Study Workflow.canvas"
+  ]
+}
