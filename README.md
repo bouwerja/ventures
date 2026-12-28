@@ -47,7 +47,7 @@
 ## 3. 2027 Year-at-a-Glance
 
 ```mermaid
-flowchart LR
+flowchart TD
   P1["Jan: Pi NAS (25h)<br/>+ ZaPoll Kickoff"]
   P2["Jan – Mar: ZaPoll<br/>(230h, learn-on-the-go)"]
   P3["Apr – Jul: Contested-Games<br/>(330h)"]
@@ -95,10 +95,9 @@ flowchart LR
 ## 5. Vault Directory Map
 
 - **[2027/README.md](./2027/README.md)** — Active 2027 timeline outline & links to every project README (`01`–`07`)
-- **`BI Service (synapsestack.com)/`** — Existing BI Service blueprint _(deferred to 2028)_
+- **`2028/BI Service (synapsestack.com)/`** — Existing BI Service blueprint _(deferred to 2028)_
 - **`Contested-Games (contested-games.net)/`** — Existing Contested-Games spec & legal/business notes
-- **`Draft (Go Apache Airflow)/`** — Earlier Airflow clone notes _(deferred to 2028)_
-- **`GOFIC/`** · **`Marketing/`** · **`Overwatch/`** — Supporting venture & research notes
+- **`2028/Go Apache Airflow/`** — Earlier Airflow clone notes _(deferred to 2028)_
 
 ---
 
